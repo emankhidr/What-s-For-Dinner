@@ -1,0 +1,425 @@
+:root {
+    --main-color: oklch(0.646 0.222 41.116);
+    --main-orange: oklch(0.705 0.213 47.604);
+    --dark-orange: oklch(0.666 0.179 58.318);
+    --main-gray: oklch(0.551 0.027 264.364);
+    --red-color:oklch(0.637 0.237 25.331);
+    --blue-color:oklch(0.623 0.214 259.815);
+    --dark-gray: oklch(0.446 0.03 256.802);
+    --dark-color: oklch(0.21 0.034 264.665);
+    --main-gradient: linear-gradient(to right bottom, oklch(0.705 0.213 47.604) 0%, oklch(0.637 0.237 25.331) 100%);
+    --raduis: 24px;
+}
+
+body {
+    scroll-padding-top: 83px;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+        "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        
+}
+
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+}
+
+
+/* navbar */
+.navbar {
+    background-color: white; /* or any solid color */
+    border-bottom: 1px solid oklch(0.954 0.038 75.164);
+    z-index: 1000;
+}
+
+.container {
+    max-width: 1250px;
+}
+
+.site-icon {
+    width: 48px;
+    height: 48px;
+    background: var(--main-gradient);
+    color: white;
+    border-radius: 24px;
+    font-size: 20px;
+
+
+}
+
+h1 {
+    color: var(--dark-color);
+    font-size: 24px;
+    font-weight: 700;
+
+}
+
+.logo p {
+    font-size: 14px;
+    color: var(--dark-gray);
+}
+
+.nav-icon {
+    font-size: 20px;
+    color: var(--dark-gray);
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.user-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--main-orange);
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.nav-icon:hover {
+    color: var(--main-color);
+}
+
+/* main */
+main {
+    padding-top: 83px;
+}
+
+.recipe {
+    padding-top: 50px;
+    background-color: oklch(0.954 0.038 75.164);
+}
+
+.recipe-content {
+    border-radius: 20px;
+}
+
+.recipe-img {
+    position: relative;
+    background-image: url('../images/Spaghetti.jpg');
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    overflow: hidden;
+}
+.recipe-content {
+    display: flex;
+    gap: 0;
+    border: 2px solid oklch(0.954 0.038 75.164);
+}
+
+.recipe-img,
+.recipe-desc {
+    flex: 1;
+}
+
+.recipe-rate {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+
+
+}
+
+span.rate {
+    color: var(--dark-color);
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+span.review {
+    color: var(--main-gray);
+    font-size: 14px;
+
+}
+
+.recipe-info-box {
+    
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    display: flex;
+    gap: 20px;
+    border-radius: 16px;
+    padding: 10px;
+    background-color: oklab(0.999994 0.0000455678 0.0000200868 / 0.95);
+   
+}
+
+.service{
+    padding-top: 5px;
+    color: var(--main-gray);
+    font-size: 14px;
+}
+.time{
+    padding-top: 5px;
+    color: var(--dark-color);
+    font-size: 16px;
+    font-weight: 700;
+}
+.info-item {
+   
+    padding: 15px;
+    padding-left: 30px ;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80px;
+}
+
+.info-item i { 
+
+
+    padding-left: 10px;
+    font-size: 24px;
+}
+
+.info-item p {
+    margin: 0;
+
+}
+.recipe-desc{
+    background-color: white;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    
+}
+
+.level{
+    background-color: oklch(0.962 0.044 156.743);
+    color: oklch(0.527 0.154 150.069);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+.country{
+    background-color: oklch(0.932 0.032 255.585);
+    color:oklch(0.488 0.243 264.376);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+.recipe-name h3{
+    color: var(--dark-color);
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.save-icon {
+    background-color: oklch(0.954 0.038 75.164);
+    color: oklch(0.646 0.222 41.116);
+    font-size: 16px;
+    font-weight: 600;
+    width: 48px;
+    height: 48px;
+    transition: all .3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+  
+
+}
+
+.save-icon:hover{
+    background-color: oklch(0.901 0.076 70.697);
+}
+
+.about-recipe  {
+    color: var(--dark-gray);
+    font-size: 18px;
+    margin: 0;
+}
+.tabs-buttons button {
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--main-gray);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0px;
+    cursor: pointer;
+    position: relative;
+}
+
+.tabs-buttons button:hover {
+    color: var(--dark-gray);
+}
+
+.tabs-buttons .active {
+    color: var(--main-color);
+}
+
+.tabs-buttons .active::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--main-color);
+    border-radius: 2px;
+}
+
+.tab-content {
+    padding: 20px 0;
+}
+
+.divider{
+    width: 90%;
+    margin: auto;
+    background-color: oklch(0.928 0.006 264.531);
+    height: 1px;
+}
+.pink {
+    background: linear-gradient(to right bottom, oklch(0.98 0.016 73.684) 0%, oklch(0.987 0.022 95.277) 100%);
+    border-radius: 20px;
+    padding: 10px 15px;
+}
+
+.line {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+     span{
+    color: oklch(0.373 0.034 259.733);
+    font-size: 16px;
+}
+    
+}
+
+
+.small-box {
+    width: 24px;
+    height: 24px;
+    background: var(--main-orange);
+    color: white;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    border-radius: 12px;
+
+}
+
+.big-box {
+    width: 48px;
+    height: 48px;
+    background: var(--main-orange);
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    border-radius: 16px;
+    flex-shrink: 0; 
+}
+.nutrition .ingredients {
+    background-color: oklch(0.985 0.002 247.839);
+    border-radius: 16px;
+    padding: 15px;
+    width: 45%; 
+    box-sizing: border-box; 
+}
+
+.icon-text i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+}
+.instructions-container {
+    background: white;         
+    border-radius: 16px;
+    padding: 15px;
+    max-height: 300px;         
+    overflow-y: auto;          
+    display: flex;
+    flex-direction: column;
+    gap: 15px;                 
+}
+
+.instruction {
+    display: flex;
+    align-items: center;
+    background: oklch(0.98 0.016 73.684);  
+    border-left: 3px solid oklch(0.828 0.189 84.429);
+    padding: 10px 15px;
+    border-radius: 8px;
+    gap: 10px;                
+
+
+}
+
+.instruction {
+    display: flex;
+    align-items: center;
+    background: oklch(0.987 0.022 95.277);
+    border-left: 3px solid oklch(0.828 0.189 84.429);
+    padding: 15px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    gap: 10px;
+    .pink-scroll {
+    background: oklch(0.954 0.038 75.164);
+    border-radius: 16px;
+    padding: 15px;
+  
+    overflow-y: auto; 
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+  
+}
+
+.icon-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: var(--dark-orange);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.icon-circle i {
+    color: white;
+    font-size: 16px;
+}
+
+.instruction p {
+    color: oklch(0.373 0.034 259.733);
+    margin: 0;
+    font-size: 16px;
+}
+
+.change{
+    background: linear-gradient(to right, oklch(0.705 0.213 47.604) 0%, oklch(0.637 0.237 25.331) 100%);
+    color: white;
+    padding: 15px 35px ;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    transition: all .3s ease;
+}
+.change:hover{
+    background: linear-gradient(to right, oklch(0.646 0.222 41.116) 0%, oklch(0.577 0.245 27.325) 100%);
+}
